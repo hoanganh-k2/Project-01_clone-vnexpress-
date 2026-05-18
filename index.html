@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VnExpress Clone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="top-strip">
+    <div class="container top-strip__inner">
+      <div class="top-strip__left">
+        <span id="currentDate"></span>
+        <span class="dot"></span>
+        <a href="#">Mới nhất</a>
+        <a href="#">Tin nóng</a>
+        <a href="#">Podcast</a>
+      </div>
+      <div class="top-strip__right">
+        <a href="#">Đăng nhập</a>
+        <a href="#">Đăng ký</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-row">
+      <button class="menu-btn" id="menuBtn" aria-label="Mở menu">☰</button>
+      <a class="brand" href="#" aria-label="VnExpress Home">
+        <span class="brand__mark">Vn</span><span class="brand__text">Express</span>
+      </a>
+      <div class="header-tools">
+        <label class="search-box">
+          <span>🔎</span>
+          <input type="search" placeholder="Tìm kiếm tin tức..." />
+        </label>
+        <a href="#" class="weather-pill">Hà Nội 29°C</a>
+      </div>
+    </div>
+
+    <nav class="main-nav" id="mainNav">
+      <div class="container nav-list">
+        <a class="active" href="#">Thời sự</a>
+        <a href="#">Kinh doanh</a>
+        <a href="#">Thế giới</a>
+        <a href="#">Sức khỏe</a>
+        <a href="#">Giải trí</a>
+        <a href="#">Thể thao</a>
+        <a href="#">Giáo dục</a>
+        <a href="#">Khoa học</a>
+        <a href="#">Số hóa</a>
+        <a href="#">Pháp luật</a>
+        <a href="#">Du lịch</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container page-grid">
+    <section class="lead-grid">
+      <article class="hero-card card">
+        <div class="hero-card__media image-cover image-hero"></div>
+        <div class="card__body">
+          <span class="kicker">Thời sự</span>
+          <h1>Hà Nội tăng cường các tuyến giao thông, nhiều khu vực trung tâm thay đổi mạnh trong tuần này</h1>
+          <p>Một bố cục trang báo điện tử kiểu VnExpress với headline lớn, ảnh nổi bật và cụm tin hỗ trợ bên dưới.</p>
+          <div class="meta-row">
+            <span>4 phút trước</span>
+            <span>1.2k bình luận</span>
+          </div>
+        </div>
+      </article>
+
+      <aside class="sidebar card">
+        <div class="card__header">
+          <h2>Tin nổi bật</h2>
+          <a href="#">Xem thêm</a>
+        </div>
+        <div class="mini-list">
+          <a class="mini-item" href="#">
+            <span class="mini-item__thumb image-cover image-1"></span>
+            <span>
+              <strong>Doanh nghiệp đẩy mạnh đầu tư công nghệ trong nửa cuối năm</strong>
+              <small>8 phút trước</small>
+            </span>
+          </a>
+          <a class="mini-item" href="#">
+            <span class="mini-item__thumb image-cover image-2"></span>
+            <span>
+              <strong>Người dân đổ về trung tâm thương mại trong kỳ nghỉ lễ</strong>
+              <small>15 phút trước</small>
+            </span>
+          </a>
+          <a class="mini-item" href="#">
+            <span class="mini-item__thumb image-cover image-3"></span>
+            <span>
+              <strong>Nhóm sinh viên phát triển thiết bị tiết kiệm năng lượng</strong>
+              <small>23 phút trước</small>
+            </span>
+          </a>
+          <a class="mini-item" href="#">
+            <span class="mini-item__thumb image-cover image-4"></span>
+            <span>
+              <strong>Thời tiết chuyển biến thất thường ở miền Bắc</strong>
+              <small>1 giờ trước</small>
+            </span>
+          </a>
+        </div>
+      </aside>
+    </section>
+
+    <section class="ticker card">
+      <div class="ticker__label">Tin nhanh</div>
+      <p id="tickerText">Cập nhật: Giao thông nhiều khu vực thành phố thay đổi theo giờ cao điểm.</p>
+    </section>
+
+    <section class="news-columns">
+      <div class="content-col">
+        <div class="section-head">
+          <h2>Thời sự</h2>
+          <a href="#">Tất cả</a>
+        </div>
+        <div class="story-list">
+          <article class="story-card card">
+            <div class="story-card__media image-cover image-5"></div>
+            <div class="story-card__body">
+              <h3>Loạt tuyến phố trung tâm được điều chỉnh giao thông để phục vụ sự kiện lớn</h3>
+              <p>Các phương án phân luồng được chuẩn bị từ sớm nhằm giảm áp lực giờ cao điểm.</p>
+            </div>
+          </article>
+          <article class="story-card card">
+            <div class="story-card__media image-cover image-6"></div>
+            <div class="story-card__body">
+              <h3>TP lớn ghi nhận mật độ khách du lịch tăng mạnh cuối tuần</h3>
+              <p>Nhiều điểm vui chơi, mua sắm và ẩm thực thu hút khách từ sáng sớm.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="article-grid">
+          <article class="article-card card">
+            <div class="article-card__thumb image-cover image-7"></div>
+            <div class="article-card__body">
+              <span class="kicker">Kinh doanh</span>
+              <h3>Nhiều doanh nghiệp công bố kế hoạch mở rộng hệ thống trong quý tới</h3>
+              <p>Thị trường nội địa tiếp tục là ưu tiên của các thương hiệu lớn.</p>
+            </div>
+          </article>
+          <article class="article-card card">
+            <div class="article-card__thumb image-cover image-8"></div>
+            <div class="article-card__body">
+              <span class="kicker">Giáo dục</span>
+              <h3>Trường đại học tăng cường chương trình thực hành và hợp tác doanh nghiệp</h3>
+              <p>Mục tiêu là đưa sinh viên tiếp cận môi trường làm việc ngay từ năm đầu.</p>
+            </div>
+          </article>
+          <article class="article-card card">
+            <div class="article-card__thumb image-cover image-9"></div>
+            <div class="article-card__body">
+              <span class="kicker">Thể thao</span>
+              <h3>Đội tuyển trẻ bước vào giai đoạn chuẩn bị chiến thuật mới</h3>
+              <p>Các buổi tập chuyên sâu được tổ chức theo cường độ cao.</p>
+            </div>
+          </article>
+          <article class="article-card card">
+            <div class="article-card__thumb image-cover image-10"></div>
+            <div class="article-card__body">
+              <span class="kicker">Giải trí</span>
+              <h3>Lịch chiếu phim và sự kiện văn hóa dày đặc trong tháng này</h3>
+              <p>Nhiều chương trình sân khấu thu hút sự quan tâm của khán giả trẻ.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <aside class="right-col">
+        <section class="card side-panel">
+          <div class="card__header">
+            <h2>Đọc nhiều</h2>
+            <a href="#">24h</a>
+          </div>
+          <ol class="rank-list">
+            <li><a href="#">Câu chuyện đô thị đang thay đổi cách người dân di chuyển hằng ngày</a></li>
+            <li><a href="#">Nhiều quán ăn nhỏ trở thành điểm check-in nhờ không gian sáng tạo</a></li>
+            <li><a href="#">Công nghệ AI hỗ trợ báo chí và xuất bản nội dung nhanh hơn</a></li>
+            <li><a href="#">Xu hướng du lịch ngắn ngày tăng mạnh dịp cuối tuần</a></li>
+            <li><a href="#">Doanh nghiệp địa phương tìm hướng đi mới qua thương mại điện tử</a></li>
+          </ol>
+        </section>
+
+        <section class="card promo-panel">
+          <div class="promo-panel__media image-cover image-11"></div>
+          <div class="card__body">
+            <span class="kicker">Xe</span>
+            <h3>Góc nhìn mới về giao thông thông minh trong thành phố</h3>
+          </div>
+        </section>
+      </aside>
+    </section>
+
+    <section class="feature-row">
+      <div class="feature-panel card">
+        <div class="feature-panel__media image-cover image-12"></div>
+        <div class="card__body">
+          <span class="kicker">Du lịch</span>
+          <h2>Khám phá vùng đồng bằng với mô hình du lịch sinh thái bền vững</h2>
+          <p>Nhiều địa phương đang làm mới sản phẩm để tạo trải nghiệm gần gũi hơn với thiên nhiên.</p>
+        </div>
+      </div>
+
+      <div class="feature-panel card">
+        <div class="feature-panel__media image-cover image-13"></div>
+        <div class="card__body">
+          <span class="kicker">Khoa học</span>
+          <h2>Nghiên cứu mới về pin lưu trữ mở ra hướng ứng dụng cho xe điện</h2>
+          <p>Những cải tiến về mật độ năng lượng đang được cộng đồng công nghệ quan tâm.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand brand--footer"><span class="brand__mark">Vn</span><span class="brand__text">Express</span></div>
+        <p>Báo điện tử VNEXPRESS. Báo tiếng Việt nhiều người xem nhất
+Thuộc Bộ Khoa học và Công nghệ
+Số giấy phép: 548/GP-BTTTT do Bộ Thông tin và Truyền thông cấp ngày 24/08/2021</p>
+      </div>
+      <div>
+        <h3>Chuyên mục</h3>
+        <ul>
+          <li><a href="#">Thời sự</a></li>
+          <li><a href="#">Kinh doanh</a></li>
+          <li><a href="#">Giải trí</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Liên kết</h3>
+        <ul>
+          <li><a href="#">Điều khoản</a></li>
+          <li><a href="#">Quy định</a></li>
+          <li><a href="#">Liên hệ</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
